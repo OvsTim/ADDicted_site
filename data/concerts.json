@@ -15,6 +15,14 @@
     "ticketsLink":"https://recashow.ru/tpost/1x2yy8g2y1-addicted",
     "slug":"msk"
   },
+    {
+    "date":"2026-04-10T00:00:00.000Z",
+    "city":"Рыбинск",
+    "location":"Перекресток",
+    "vkLink":"https://vk.com/club236828391",
+    "ticketsLink":"https://recashow.ru/tpost/1x2yy8g2y1-addicted",
+    "slug":"ryb"
+  },
   {
     "date":"2026-04-11T00:00:00.000Z",
     "city":"Череповец",
@@ -23,14 +31,7 @@
     "ticketsLink":"https://recashow.ru/tpost/1x2yy8g2y1-addicted",
     "slug":"chrpvts"
   },
-  {
-    "date":"2026-04-10T00:00:00.000Z",
-    "city":"Рыбинск",
-    "location":"Перекресток",
-    "vkLink":"https://vk.com/club236828391",
-    "ticketsLink":"https://recashow.ru/tpost/1x2yy8g2y1-addicted",
-    "slug":"ryb"
-  },
+
   {
     "date":"2026-04-18T00:00:00.000Z",
     "city":"Нижний Новгород",
