@@ -1,5 +1,6 @@
 import Image from 'next/image';
 
+import gdeTy from '@/public/album/gde-ty.webp';
 import nochi from '@/public/album/Nochi.webp';
 import vk from '@/public/music/vk.png';
 import otgoloski from '@/public/album/otgoloski.webp';
@@ -10,6 +11,12 @@ import { AlbumData } from '@/app/types';
 
 export const Album = () => {
   const albums: AlbumData[] = [
+    {
+      image: gdeTy,
+      linkVk: 'https://band.link/rkTLs',
+      linkYm: 'https://band.link/rkTLs',
+      slug: 'gdeTy',
+    },
     {
       image:nochi,
       linkVk:'https://band.link/t3i8D',
