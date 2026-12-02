@@ -1,9 +1,8 @@
 import Image from 'next/image';
 
 import gdeTy from '@/public/album/gde-ty.webp';
-import nochi from '@/public/album/Nochi.webp';
+import bumazhnyySamoletik from '@/public/album/bumazhnyy-samoletik.webp';
 import vk from '@/public/music/vk.png';
-import otgoloski from '@/public/album/otgoloski.webp';
 
 import yandex from '@/public/music/yandex.png';
 import Link from 'next/link';
@@ -12,30 +11,17 @@ import { AlbumData } from '@/app/types';
 export const Album = () => {
   const albums: AlbumData[] = [
     {
+      image: bumazhnyySamoletik,
+      linkVk: 'https://band.link/3LZYP',
+      linkYm: 'https://band.link/3LZYP',
+      slug: 'bumazhnyySamoletik',
+    },
+    {
       image: gdeTy,
       linkVk: 'https://band.link/rkTLs',
       linkYm: 'https://band.link/rkTLs',
       slug: 'gdeTy',
     },
-    {
-      image:nochi,
-      linkVk:'https://band.link/t3i8D',
-      linkYm:'https://band.link/t3i8D',
-      slug:'pochemuTak',
-  },
-      {
-          image:otgoloski,
-          linkVk:'https://band.link/RiFCD',
-          linkYm:'https://band.link/RiFCD',
-          slug:'otgoloski',
-      },
-
-    // {
-    //   image: noch,
-    //   linkVk: 'https://music.vk.com/link/VgyEj',
-    //   linkYm: 'https://music.yandex.ru/album/35726799',
-    //   slug:'noch',
-    // }
   ];
 
   return (
